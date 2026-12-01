@@ -11,4 +11,4 @@ for word in words:
 print(longest)
 
 # Time Complexity : O(n) -> Traverse through the string once
-# Space Complexity :  O(n) -> The split() function creates a new list so the space complexity is O(n)
+# Space Complexity :  O(n) -> Split() function creates a new list so the space complexity is O(n)
